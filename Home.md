@@ -1,1 +1,3 @@
-Welcome to the ghostrun wiki!
+# Development Areas
+* [[Maze Level Format]]
+* [[Maze Editor Webapp]]
