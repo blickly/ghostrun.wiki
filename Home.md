@@ -1,3 +1,3 @@
-# Development Areas
+## Active Development Areas
 * [[Maze Level Format]]
 * [[Maze Editor Webapp]]
