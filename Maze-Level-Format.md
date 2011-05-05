@@ -7,15 +7,13 @@ We need to decide the format of our mazes to be saved by the webapp and loaded o
 * ...
 
 ## Example usage
-I'm guessing that if we go with XML, we'll have a form of something similar to (feel free to edit):
-```xml
-<Node id="42">
-  <LatLng lat=136.98239 lng=-96.1234></LatLng>
-</Node>
-<Node id="27">
-  <LatLng lat=136.98843 lng=-96.12282></LatLng>
-</Node>
-<Edge id="13" source="27" dest="42"></Edge>
+Json format:
+
+{"node" : [{ "id" : <int>,
+             "lat" : <int>,
+             "lng" : <int>,
+             "neighbors" : [<int>]}+],
+ "routes" : { "id1 id2" : [{"lat" : <int>, "lng" : <int>}]}
 
 For a graph, all we need are nodes and edges. This XML format describes the following data structures in python:
 
