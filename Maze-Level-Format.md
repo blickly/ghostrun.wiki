@@ -8,14 +8,14 @@ We need to decide the format of our mazes to be saved by the webapp and loaded o
 
 ## Example usage
 Json format:
-<code>
+<code><pre>
     [{ "id" : <int>,
        "user-added" : <bool>,
        "lat" : <int>,
        "lng" : <int>,
        "neighbors" : [<int>]}+]
     }]
-</code>
+</code></pre>
 
 For a graph, all we need are nodes and edges. This XML format describes the following data structures in python:
 
