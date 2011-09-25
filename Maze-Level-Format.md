@@ -3,7 +3,7 @@ We need to decide the format of our mazes to be saved by the webapp and loaded o
 ## Json format
 <code><pre>
 [{ "id" : \<int>,
-   "user-added" : \<bool>,
+   "user_added" : \<bool>,
    "lat" : \<int>,
    "lng" : \<int>,
    "neighbors" : [\<int>]}+]
