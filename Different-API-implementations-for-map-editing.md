@@ -1,20 +1,30 @@
+## Non-concurrent API
+`CREATE {json string}` returns `id`
+
+`PUT {id, json string}`
+
+`GET {id}` returns `json string`
+
+`DELETE` probably unsupported
+
+
 ## Points/edges API
 
 ### POINTS
-`CREATE {lat, long}` returns `id`
+`CREATE {mapId, lat, long}` returns `pointId`
 
-`GET {id}` returns `(lat,long)`
+`GET {mapId, pointId}` returns `(lat,long)`
 
 ### EDGES
-`CREATE {pointId1, pointId2}` returns `id`
+`CREATE {mapId, pointId1, pointId2}` returns `id`
 
-`GET {edgeId}` returns `(pointId1, pointId2)`
+`GET {mapId, edgeId}` returns `(pointId1, pointId2)`
 
-`GET {pointId}` returns `set({edgeId})`
+`GET {mapId, pointId}` returns `set({edgeId})`
 
 ## Edges-only API
-`CREATE {lat1, long1, lat2, long2}` returns `id`
+`CREATE {mapId, lat1, long1, lat2, long2}` returns `edgeId`
 
-`GET {id}` returns `{lat1, long1, lat2, long2}`
+`GET {mapId, edgeId}` returns `{lat1, long1, lat2, long2}`
 
-`GET {lat1,lat2}` returns `set({edgeId})`
+`GET {mapId, lat1,lat2}` returns `set({edgeId})`
