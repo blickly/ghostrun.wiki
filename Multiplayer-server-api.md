@@ -4,7 +4,7 @@ The API response from the server tells the location of all the other players, an
 <pre>
 {
  'players' : [
-    { 'pid' : int, 'lat' : float, 'lng' : float, 'DARREN?' : bool }
+    { 'pid' : int, 'lat' : float, 'lng' : float, 'pacman?' : bool }
   ],
  'dead' : bool
 }
