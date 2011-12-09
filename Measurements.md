@@ -5,8 +5,17 @@ Fill in what we are trying to measure. (A vs B etc etc?)
 * Latency vs. server load (i.e. fake phones)
 * Dropped packets vs. server load
 
+
 ## Methodology
-How to measure the latency between two phones?
+### How to measure dropped packets?
+* Sent from phone to server, but server never receives
+  - Two cause: network  OR  server
+* Response sent from server to phone, but phone never receives
+  - Only one real cause: network drops the packet => indep variable signal strength
+  - Maybe we don't need to measure this, since we can measure network in the phone sending case.
+  - This is the uncommon failure case.
+
+### How to measure the latency between two phones?
 
 Potential solutions:
 
