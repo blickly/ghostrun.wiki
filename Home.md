@@ -1,6 +1,6 @@
-## Current Development Areas
-* [[Different API implementations for map editing]]
 
-## Old Development Areas
+* [[Measurements]]
+* [[Multiplayer Server API]]
+
+## Old Docs
 * [[Maze Level Format]]
-* [[Maze Editor Webapp]]
