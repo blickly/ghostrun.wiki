@@ -4,7 +4,7 @@ Fill in what we are trying to measure. (A vs B etc etc?)
 * Latency vs. phone signal strength
 * Latency vs. server load (i.e. fake phones)
 * Dropped packets vs. server load
-
+* Request rate vs. Pacmen drawn
 
 ## Methodology
 ### How to measure dropped packets?
